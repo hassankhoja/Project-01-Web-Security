@@ -1,0 +1,42 @@
+# Raw sensitive evidence
+reconnaissance/*-test.txt
+reconnaissance/successful-login-response.txt
+reconnaissance/successful-login-response-redacted.txt
+
+# Local secrets and environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.kdbx
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Local and temporary files
+*.log
+*.tmp
+.DS_Store
+
+# All raw test-response evidence
+reconnaissance/*-test.txt
+reconnaissance/*-response.txt
+reconnaissance/*-headers.txt
+
+# Raw registration response
+reconnaissance/test-account-registration.txt
+
+# Large generated frontend bundle
+reconnaissance/main.js
+
+# Duplicate redacted login response
+reconnaissance/successful-login-response-redacted-public.txt
+
+# Confidential raw evidence
+/evidence/acquisitions-content.txt
+/evidence/01-exposed-confidential-document.png
