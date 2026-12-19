@@ -136,13 +136,10 @@ The assessment included:
 
 ```text
 Project-01-Web-Security/
-├── evidence/
-│   └── 01-exposed-confidential-document.png
 ├── reconnaissance/
 │   ├── CORS-ASSESSMENT.md
 │   ├── FTP-EXPOSURE-NOTES.md
-│   ├── baseline.txt
-│   └── sanitized evidence files
+│   └── sanitized reconnaissance evidence
 ├── reports/
 │   ├── FINDING-01.md
 │   ├── FINDING-02.md
@@ -170,4 +167,4 @@ No unauthorized third-party systems were targeted.
 
 ---
 
-**Project Status:** Assessment and documentation in progress.
+**Project Status:** Assessment and documentation completed.
